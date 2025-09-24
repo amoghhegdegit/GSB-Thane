@@ -1,0 +1,159 @@
+# GSB Temple Management System - Git Ignore File
+
+# Sensitive Configuration Files
+config/config.php
+.env
+.env.local
+.env.production
+
+# Database Files (if using SQLite)
+*.db
+*.sqlite
+*.sqlite3
+
+# Data Files (JSON Database - Optional: Remove if you want to include sample data)
+# data/*.json
+
+# Log Files
+*.log
+logs/
+error.log
+access.log
+
+# Temporary Files
+tmp/
+temp/
+cache/
+*.tmp
+*.temp
+
+# PHP Specific
+*.php~
+*.php.bak
+.php_cs.cache
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Composer Dependencies
+vendor/
+composer.lock
+composer.phar
+
+# Node.js Dependencies (if using npm/yarn)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# Build and Distribution
+build/
+dist/
+public/build/
+
+# Upload Directories
+uploads/
+files/
+attachments/
+
+# Backup Files
+backup/
+*.backup
+*.bak
+*.old
+
+# Session Files
+sessions/
+*.sess
+
+# Generated Files
+generated/
+*.generated.*
+
+# QR Code Cache (if implemented)
+qr_cache/
+qr_codes/
+
+# PDF Cache
+pdf_cache/
+*.pdf.cache
+
+# Image Cache
+image_cache/
+thumbnails/
+
+# System Files
+.htaccess.backup
+robots.txt.backup
+
+# Development Tools
+.phpunit.result.cache
+phpunit.xml
+.phpcs.xml
+.phpmd.xml
+
+# OS Generated Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Windows
+desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+
+# Security
+*.key
+*.pem
+*.crt
+*.csr
+private/
+secrets/
+
+# Performance and Monitoring
+newrelic.ini
+.blackfire.ini
+
+# Documentation Build
+docs/_build/
+site/
+
+# Test Coverage
+coverage/
+.coverage
+htmlcov/
+
+# Local Development
+local/
+dev/
+development/
+
+# Archive Files
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# Specific to this project
+# Uncomment if you want to exclude specific data files
+# data/users.json
+# data/bookings.json
+# data/tickets.json
